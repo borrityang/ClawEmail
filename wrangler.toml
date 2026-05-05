@@ -1,4 +1,4 @@
-name = "clawemail"
+name = "clawmail"
 main = "src/cloudflare/index.ts"
 compatibility_date = "2026-05-05"
 
